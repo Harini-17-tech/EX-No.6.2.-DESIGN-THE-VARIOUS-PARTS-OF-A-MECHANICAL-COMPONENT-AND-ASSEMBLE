@@ -24,30 +24,37 @@ The inserted elements update with changes to the original design
 Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
 
 ## PROCEDURE:
-### STEP 1: 
- Identifying the given model.
+1. Create a New Design:
 
-### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
+Open Autodesk Fusion 360, create a new design, and set the units to match the reference drawing.
 
-### STEP 3: 
-We place the base model onto the X-Y plane.
+2.Create the base plate: 
+Start a sketch on the XY plane. Draw the base plate outline and add the mounting holes shown in the drawing. Dimension the outline, hole diameters, and hole locations from the drawing. Finish the sketch and extrude the plate to its specified thickness.
+3.Create the gear components:
+ Create each gear as a separate component. Sketch the gear profile, including its teeth and central opening, using the drawing’s dimensions. Extrude each profile to the specified thickness. Add any hub or raised features shown, and keep the gear centers aligned with the mounting positions on the base plate.
+4.Position the gears:
+ Place the gears over the base plate. Use the drawing to set the center-to-center spacing so the gear teeth mesh correctly. Add revolute joints at the gear centers so each gear can rotate around its axle.
+5.Create the long arms:
+ Make each long arm as a separate component. Sketch its outline with the pivot holes at the locations shown, then extrude it to the specified thickness. Add any steps or changes in width visible in the model. Attach each arm to its gear or pivot using the appropriate joint.
+6.Create the connecting links:
+ Sketch and extrude the green connecting links as separate components. Add a hole at each end of each link, using the dimensions and spacing from the drawing. Connect the links between the arm pivots and the gear or central pivots with revolute joints.
+7.Add pins or spacers:
+ Create cylindrical pins or spacers where the links meet. Dimension their diameters and lengths from the drawing, and position them so the connected parts can rotate without overlapping.
+8.Assemble and check movement:
+ Use Assemble > Joint to connect the components. Use revolute joints at rotating pivots and rigid joints for parts that should remain fixed together. Drag the mechanism to check that the gears turn and the links move without colliding.
+9.Check dimensions and save:
+ Compare the assembled design with the drawing. Check the base plate, gear sizes, pivot spacing, arm lengths, link lengths, hole sizes, and component thicknesses using Inspect > Measure. Save the final design.
 
-### STEP 4: Aligning the components
-Then we align the imported, Gear linkage model, in its respective slot of the base.
-For aligning the component onto the base, we use the align option, available in Modify>Align.
-For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
-
-### STEP 5: 
-We follow the same steps for aligning the components onto their respective      slots on the base component.
-
-### Note: 
+Save the final design.### Note: 
 If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
 
 ## INPUT: 
-![image](https://user-images.githubusercontent.com/113594316/199641859-1ebade5e-7bb4-4047-aa4b-89ae1d934ba0.png)
+<img width="835" height="688" alt="Screenshot 2026-12-07 154617" src="https://github.com/user-attachments/assets/aec1d9d5-63e1-4b35-991b-fd24a039bf80" />
+
 
 ## OUTPUT:
+<img width="1055" height="743" alt="Screenshot 2026-12-07 154802" src="https://github.com/user-attachments/assets/7cba1600-46db-4442-bcd1-4ac14543f17c" />
+
 
 ## RESULT:
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
